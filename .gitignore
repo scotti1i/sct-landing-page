@@ -1,0 +1,8 @@
+.DS_Store
+node_modules/
+__pycache__/
+# 运行时产物：拆站、生图、验收截图都落在工作目录，不进仓库
+/capture/
+/gen/
+/review/
+/site/
