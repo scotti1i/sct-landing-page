@@ -7,6 +7,8 @@ compatibility: Claude Code 或 Codex CLI；Playwright（借系统 Chrome，不�
 
 # 带货独立站单页生产线（复刻法）
 
+作者：[Scott · SCT 出海](https://sctcamp.com/about)。
+
 **设计感不是「参考」出来的，是「复刻」出来的。** 2026-09-11 实测：让 AI「参考 ayocin 做一个」= 惨不忍睹；把 ayocin 拆到源码级、内容一一映射、素材生成到融入、动效按原数值移植、逐屏对照修三轮 = 一天到位（成品 https://fiber.sctcamp.com/ ，本 skill 的 `templates/site/` 就是它的源码）。
 
 ```
